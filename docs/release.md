@@ -55,12 +55,12 @@ for p in tasks-core tasks-cli tasks-api; do pnpm --filter @hastycapybara/$p publ
 - [x] 확인: Open VSX 1.1.0(`verified=true`), npm `tasks-core`·`tasks-cli`·`tasks-api` 1.1.0(provenance 모두 있음), `tasks-cli`에 THIRD_PARTY_NOTICES. **`tasks-api`만 레지스트리 반영이 약 4분 늦음**(로그는 09:47 Published, 목록은 09:52) — 기다리면 됨
 - [x] 설치본 교체: 개발용 vsix 대신 마켓 설치본(VS Code는 Marketplace, Cursor는 Open VSX) — 2026-10-09 사용자
 
-## 1.1.9 게시 (2026-12-05 준비)
+## 1.1.9 게시 (2026-12-05)
 - 내용: M39(렌더 보기 블록 바로 쓰기), M40(라이브 보기 시험판), 메모 줄 표시·고치기, 렌더 보기 찾기·`#제목` 링크, 필드 없는 체크리스트, 저작권 표기 Hasty Capybara. `m40-live-preview`를 main에 fast-forward로 합침(12-05)
 - [x] 사용자 확인(Cursor, 12-05): 라이브 보기·M39 "다 잘 돼"
 - [x] 검증: typecheck·lint, 단위 879, 웹뷰 74, `build:packages`, 통합 104, `pnpm package`(36 files — 라이브 보기 `live.js`가 늘어 35 → 36). vsix `7d43c20e…`
-- [ ] Marketplace 업로드(사용자) → 공개 확인 → 마켓 사본 `releases/`
-- [ ] 태그 `v1.1.9` → Release 확인(Open VSX, npm 3개, GitHub Release 파일 `releases/`)
+- [x] Marketplace 업로드(사용자, 12-05) → 18:58 KST 공개. 마켓 사본(gzip을 풀어) = 업로드본 `7d43c20e…` → `releases/`
+- [x] 태그 `v1.1.9`(6dadf3d) → **Release가 `pnpm typecheck`에서 실패**(시험 파일 타입 오류, 게시 전 단계라 아무것도 안 나감, incidents #54) → 고친 커밋 22ac2e6으로 태그를 옮겨(사용자 허락) 다시 푸시 → 성공(2분 14초). 로그: Open VSX `🚀 v1.1.9`, npm `tasks-core`·`tasks-cli`·`tasks-api` 1.1.9. 조회 확인: Open VSX 1.1.9(`verified=true`), npm은 몇 분 늦게 반영. GitHub Release 파일 `releases/`(`.github.vsix` `0a9064e8…`, tgz 3개)
 
 ## 1.1.8 게시 (2026-10-31)
 - 내용: M38(렌더 보기에서 인용문을 클릭해 바로 쓰기, 빈 인용문에 연한 "입력", 인용문 안 줄바꿈을 그대로 보임) + 저장된 쿼리가 `tasksmd.exclude`·`.gitignore`를 따름(버그)
@@ -129,6 +129,8 @@ for p in tasks-core tasks-cli tasks-api; do pnpm --filter @hastycapybara/$p publ
 
 | 버전 | 파일 | 출처 | SHA-256 |
 |---|---|---|---|
+| 1.1.9 | `tasks-for-markdown-1.1.9.marketplace.vsix` | VS Code Marketplace에 올린 파일(마켓에서 다시 받음, gzip을 풀면 업로드본과 같음) | `7d43c20edd9f2397…` |
+| 1.1.9 | `tasks-for-markdown-1.1.9.github.vsix` | GitHub Release·Open VSX(Actions 빌드) | `0a9064e80ccf02b2…` |
 | 1.1.8 | `tasks-for-markdown-1.1.8.marketplace.vsix` | VS Code Marketplace에 올린 파일(마켓에서 다시 받음, gzip을 풀면 업로드본과 같음) | `48e4e1406bf712af…` |
 | 1.1.8 | `tasks-for-markdown-1.1.8.github.vsix` | GitHub Release·Open VSX(Actions 빌드) | `5c90b15adffd6752…` |
 | 1.1.7 | `tasks-for-markdown-1.1.7.marketplace.vsix` | VS Code Marketplace에 올린 파일(마켓에서 다시 받음, gzip을 풀면 업로드본과 같음) | `8002b61a8f9ae22c…` |

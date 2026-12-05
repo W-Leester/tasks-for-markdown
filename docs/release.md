@@ -55,6 +55,13 @@ for p in tasks-core tasks-cli tasks-api; do pnpm --filter @hastycapybara/$p publ
 - [x] 확인: Open VSX 1.1.0(`verified=true`), npm `tasks-core`·`tasks-cli`·`tasks-api` 1.1.0(provenance 모두 있음), `tasks-cli`에 THIRD_PARTY_NOTICES. **`tasks-api`만 레지스트리 반영이 약 4분 늦음**(로그는 09:47 Published, 목록은 09:52) — 기다리면 됨
 - [x] 설치본 교체: 개발용 vsix 대신 마켓 설치본(VS Code는 Marketplace, Cursor는 Open VSX) — 2026-10-09 사용자
 
+## 1.1.9 게시 (2026-12-05 준비)
+- 내용: M39(렌더 보기 블록 바로 쓰기), M40(라이브 보기 시험판), 메모 줄 표시·고치기, 렌더 보기 찾기·`#제목` 링크, 필드 없는 체크리스트, 저작권 표기 Hasty Capybara. `m40-live-preview`를 main에 fast-forward로 합침(12-05)
+- [x] 사용자 확인(Cursor, 12-05): 라이브 보기·M39 "다 잘 돼"
+- [x] 검증: typecheck·lint, 단위 879, 웹뷰 74, `build:packages`, 통합 104, `pnpm package`(36 files — 라이브 보기 `live.js`가 늘어 35 → 36). vsix `7d43c20e…`
+- [ ] Marketplace 업로드(사용자) → 공개 확인 → 마켓 사본 `releases/`
+- [ ] 태그 `v1.1.9` → Release 확인(Open VSX, npm 3개, GitHub Release 파일 `releases/`)
+
 ## 1.1.8 게시 (2026-10-31)
 - 내용: M38(렌더 보기에서 인용문을 클릭해 바로 쓰기, 빈 인용문에 연한 "입력", 인용문 안 줄바꿈을 그대로 보임) + 저장된 쿼리가 `tasksmd.exclude`·`.gitignore`를 따름(버그)
 - [x] 검증: typecheck·lint, 단위 862, 웹뷰 41, `build:packages`, 통합 95, `pnpm package`(35 files, 타입 파일·`tasksmd.cjs`), 번들 CLI `tasksmd info` 1.1.8. vsix `48e4e140…`

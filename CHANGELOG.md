@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.9 — unreleased
+## 1.1.9 — 2026-12-05
 
 - **Live view (trial).** A third way to open a note, next to the source and the rendered view: you type anywhere as in the text editor, and Markdown marks (`##`, `**`, `- [ ]`, links) show only on the line the cursor is on, as in Obsidian. Tasks show with checkboxes and in columns with the column header, ＋ Add task under each task list, ` ```tasks ` blocks show their results in place (with sort, the show filter and the column menu), and tables, images, front matter and other extensions' previews (Mermaid) are drawn off the cursor. The task keys, ✎ ⏩ 💬 ＋ and the font and column settings work as in the rendered view. Open it with **Tasks: Open live view (trial)** or the **Live** button; it can also be the default editor (**Tasks: Rendered view as default editor**). Not yet: math, ticking tasks inside quotes.
 - **Type into any block in the rendered view.** Click a paragraph, heading, list item (just that item, with its sub-items), table or code block and its Markdown opens in a text box in place, with the same keys as quotes (`Cmd/Ctrl+Enter`, clicking outside or `Cmd/Ctrl+S` saves, `Esc` cancels). Task rows stay as they are (click selects, double-click or ✎ edits). **＋ Write** at the end of the note adds new text.

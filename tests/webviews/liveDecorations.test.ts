@@ -128,7 +128,7 @@ describe('live view decorations (M40)', () => {
   it('[text] is a link only when the note defines it; a footnote mark stays text', () => {
     const s = state('[a][ref] and [ref] and [none] and [^1]\n\n[ref]: https://a.b\n[^1]: note');
     const ds = liveDecos(s, new Set());
-    expect(ds.filter((d) => d.kind === 'mark' && d.cls === 'cm-lv-link' && d.href === 'https://a.b' && s.doc.lineAt(d.from).number === 1).map((d) => s.doc.sliceString(d.from, d.to))).toEqual(['a', 'ref']);
-    expect(ds.filter((d) => d.kind === 'mark' && d.cls === 'cm-lv-nolink').map((d) => s.doc.sliceString(d.from, d.to))).toEqual(['[none]', '[^1]']);
+    expect(ds.filter((d): d is Extract<LiveDeco, { kind: 'mark' }> => d.kind === 'mark' && d.cls === 'cm-lv-link' && d.href === 'https://a.b' && s.doc.lineAt(d.from).number === 1).map((d) => s.doc.sliceString(d.from, d.to))).toEqual(['a', 'ref']);
+    expect(ds.filter((d): d is Extract<LiveDeco, { kind: 'mark' }> => d.kind === 'mark' && d.cls === 'cm-lv-nolink').map((d) => s.doc.sliceString(d.from, d.to))).toEqual(['[none]', '[^1]']);
   });
 });

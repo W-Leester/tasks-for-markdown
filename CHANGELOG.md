@@ -2,6 +2,7 @@
 
 ## 1.1.9 — unreleased
 
+- **Live view (trial).** A third way to open a note, next to the source and the rendered view: you type anywhere as in the text editor, and Markdown marks (`##`, `**`, `- [ ]`, links) show only on the line the cursor is on, as in Obsidian. Tasks show with checkboxes and in columns with the column header, ＋ Add task under each task list, ` ```tasks ` blocks show their results in place (with sort, the show filter and the column menu), and tables, images, front matter and other extensions' previews (Mermaid) are drawn off the cursor. The task keys, ✎ ⏩ 💬 ＋ and the font and column settings work as in the rendered view. Open it with **Tasks: Open live view (trial)** or the **Live** button; it can also be the default editor (**Tasks: Rendered view as default editor**). Not yet: math, ticking tasks inside quotes.
 - **Type into any block in the rendered view.** Click a paragraph, heading, list item (just that item, with its sub-items), table or code block and its Markdown opens in a text box in place, with the same keys as quotes (`Cmd/Ctrl+Enter`, clicking outside or `Cmd/Ctrl+S` saves, `Esc` cancels). Task rows stay as they are (click selects, double-click or ✎ edits). **＋ Write** at the end of the note adds new text.
 - **Fix: copy, paste, cut, undo and redo in a quote's text box in the rendered view.** `Cmd/Ctrl+C`, `V`, `X`, `Z`, `Cmd+Shift+Z` / `Ctrl+Y` and `Cmd/Ctrl+A` did nothing in the desktop app (Cursor, VS Code), and neither did the editor's shortcuts (`Cmd+P`, `Cmd+Shift+P`, `Cmd+W`, …) while typing there. `Cmd/Ctrl+S` in the box now saves the quote and the note.
 - **Notes show under their task in query results**, one `💬` line each, with `💬 N` beside the description (they were folded behind it); `💬 N` folds them, and a folded list stays folded when the results are drawn again.
@@ -14,6 +15,7 @@
 - **Copyright holder is now written as "Hasty Capybara"** (the registered business name) in the license and the npm packages' author field. The publisher ID `HastyCapybara` and the package names are unchanged.
 
 ### 한국어 요약
+- **라이브 보기(시험판):** 소스·렌더 보기에 이은 세 번째 보기. 텍스트 편집기처럼 어디서나 바로 쓰고, 마크다운 기호(`##`·`**`·`- [ ]`·링크)는 커서가 있는 줄에만 보임(Obsidian처럼). 태스크는 체크박스와 열(열 제목 줄 포함), 목록 끝에 ＋ 태스크 추가, ` ```tasks ` 블록은 그 자리에 결과(정렬·보기 필터·열 메뉴), 표·그림·앞머리·다른 확장의 미리보기(머메이드)는 커서가 없을 때 그려짐. 태스크 단축키, ✎ ⏩ 💬 ＋, 글꼴·열 설정은 렌더 보기와 같음. **Tasks: 라이브 보기로 열기(시험판)** 또는 **라이브** 버튼, 기본 편집기로도 고를 수 있음(**Tasks: 렌더 보기를 기본 편집기로**). 아직 안 되는 것: 수식, 인용문 속 태스크 체크.
 - **렌더 보기에서 어느 블록이든 바로 쓰기:** 문단·제목·목록 항목(그 항목과 하위 항목)·표·코드 블록을 클릭하면 그 자리에 마크다운 원문 입력칸이 열림. 키는 인용문과 같음(`Cmd/Ctrl+Enter`·바깥 클릭·`Cmd/Ctrl+S` 저장, `Esc` 취소). 태스크 줄은 그대로(클릭은 줄 고르기, 더블클릭·✎ 편집). 노트 끝 **＋ 글 쓰기**로 새 글.
 - **고침: 렌더 보기 인용문 칸의 복사·붙여넣기·잘라내기·되돌리기·다시 하기**(`Cmd/Ctrl+C·V·X·Z`, `Cmd+Shift+Z`/`Ctrl+Y`, `Cmd/Ctrl+A`)와 칸 안에서의 에디터 단축키(`Cmd+P`·`Cmd+Shift+P`·`Cmd+W` 등)가 데스크톱 앱(Cursor·VS Code)에서 안 되던 문제. 칸에서 `Cmd/Ctrl+S`는 인용문과 노트를 저장.
 - **쿼리 결과의 메모가 태스크 아래에 한 줄씩 `💬`로 보임**, 설명 옆에 `💬 N`(전에는 접혀 있었음). `💬 N`을 누르면 접히고, 접은 것은 다시 그려져도 유지.

@@ -62,6 +62,7 @@ All keys can be changed with **Tasks: Keyboard shortcuts**; the full list is und
 - **Query language** — the Obsidian Tasks query language in ` ```tasks ` blocks, saved queries and a visual query builder.
 - **Recurrence, statuses, dependencies** — `🔁 every month on the last`, custom statuses with presets, `🆔`/`⛔` dependencies with blocked detection, urgency score.
 - **Rendered view** — an interactive preview: tick, edit, postpone, add notes, type into paragraphs, lists, tables and quotes, find (`Cmd/Ctrl+F`), show or hide columns, live query results (`Cmd/Ctrl+Shift+R`).
+- **Live view (trial)** — write anywhere as in a text editor; Markdown marks show only on the line you are on, tasks show in columns with checkboxes and query results in place (**Tasks: Open live view (trial)**, or the **Live** button in the rendered view's toolbar).
 - **Notes** — indented bullets under a task are its notes; add them from the rendered view with 💬.
 - **More views** — create/edit dialog, kanban, calendar, weekly statistics, archive, daily notifications.
 - **AI and automation** — MCP server for AI agents, public extension API, commands, CLI and library (see [Use it with AI](#use-it-with-ai) and [Extend it](#extend-it)).
